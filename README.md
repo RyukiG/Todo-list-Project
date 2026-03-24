@@ -1,16 +1,40 @@
-# React + Vite
+Tailwind Anotações
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+margin -> classe 
 
-Currently, two official plugins are available:
+```css
+div {
+  margin: 10px;
+}
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+.m-2 {
+  margin: 10px;
+}
+```
 
-## React Compiler
+ ```html
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+ <div class="m-[15px]"></div>
 
-## Expanding the ESLint configuration
+ ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+ Comandos Principais
+
+left -> l
+right -> r
+top -> t
+bottom -> b
+
+ m -> margin
+ p -> padding
+
+ também conseguimos colocar eixo X e Y nas margens e paddinngs
+
+ usamos o x e y
+
+```html
+
+<div class="mx-2 my-4 px-2 py-4"></div>
+
+```
